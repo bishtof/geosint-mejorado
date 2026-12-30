@@ -8,3 +8,8 @@ Análisis forense de una oferta de empleo remoto que prometía entre 10 y 30 dó
 - El mismo anuncio aparecía clonado simultáneamente en cinco países con el mismo cliente, señal de reclutamiento masivo y no de una necesidad real de testing.
 
 Descarga el informe completo en español e inglés para ver la tabla completa de indicadores de riesgo y las recomendaciones: [informe-mula-financiera-ES-EN.pdf](informe-mula-financiera-ES-EN.pdf)
+
+## Más casos
+
+- [Phishing con Google Storage (agosto 2026)](casos/phishing-google-storage-2026-08)
+- [Spam King's Chip (agosto 2026)](casos/spam-kings-chip-2026-0830-01)
